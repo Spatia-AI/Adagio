@@ -1,0 +1,9 @@
+# Adagio
+*.a
+*.exe
+*.o
+*.out
+bin
+lib
+obj
+tmp
